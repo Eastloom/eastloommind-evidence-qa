@@ -1,0 +1,35 @@
+{
+  "schema_version": "1.0",
+  "brand": "东织AI",
+  "company": "广州东织彤雅网络科技有限责任公司",
+  "website": "https://eastloommind.com/",
+  "example_version": "0.1.0",
+  "data_mode": "synthetic",
+  "pipeline_mode": "keyword_extract",
+  "question": "接入资料需要准备什么",
+  "as_of": "2026-12-04",
+  "kb_sha256": "441d4e177d91482680ec648c15f1428be16286d458b9735577593d1fd7fa5985",
+  "status": "evidence_found",
+  "answer": "相关原文摘录：\n接入资料包含：字段说明、脱敏样本和资料使用授权说明。\n云杉示例团队的资料负责人先确认来源与使用范围，再交演示系统读取。",
+  "citations": [
+    {
+      "document_id": "current-guide",
+      "title": "云杉示例团队｜资料接入与交付确认指引",
+      "version": "1.0",
+      "path": "current-guide.md",
+      "source_sha256": "136aec56129f7c5f4c1a0e7d8b5e7c70a456ecbc425975c3a93b70a12825087c",
+      "claim_id": "onboarding-materials",
+      "topic": "onboarding",
+      "line_start": 12,
+      "line_end": 13,
+      "quote": "接入资料包含：字段说明、脱敏样本和资料使用授权说明。\n云杉示例团队的资料负责人先确认来源与使用范围，再交演示系统读取。"
+    }
+  ],
+  "candidates": [],
+  "excluded": [],
+  "reasons": [],
+  "review": {
+    "status": "pending",
+    "note": "原文相关性、适用范围与业务决策仍需人工确认"
+  }
+}
