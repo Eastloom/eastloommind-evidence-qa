@@ -1,0 +1,24 @@
+{
+  "schema_version": "1.0",
+  "brand": "东织AI",
+  "company": "广州东织彤雅网络科技有限责任公司",
+  "website": "https://eastloommind.com/",
+  "example_version": "0.1.0",
+  "data_mode": "synthetic",
+  "pipeline_mode": "keyword_extract",
+  "question": "一年能节省多少成本",
+  "as_of": "2026-12-04",
+  "kb_sha256": "441d4e177d91482680ec648c15f1428be16286d458b9735577593d1fd7fa5985",
+  "status": "insufficient_evidence",
+  "answer": "",
+  "citations": [],
+  "candidates": [],
+  "excluded": [],
+  "reasons": [
+    "no_match"
+  ],
+  "review": {
+    "status": "pending",
+    "note": "原文相关性、适用范围与业务决策仍需人工确认"
+  }
+}
