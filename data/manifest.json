@@ -1,0 +1,104 @@
+{
+  "schema_version": "1.0",
+  "data_mode": "synthetic",
+  "documents": [
+    {
+      "id": "current-guide",
+      "title": "云杉示例团队｜资料接入与交付确认指引",
+      "version": "1.0",
+      "path": "current-guide.md",
+      "sha256": "136aec56129f7c5f4c1a0e7d8b5e7c70a456ecbc425975c3a93b70a12825087c",
+      "effective_from": "2026-12-01",
+      "valid_until": "2027-12-31",
+      "status": "approved",
+      "claims": [
+        {
+          "id": "onboarding-materials",
+          "topic": "onboarding",
+          "match_all": [
+            "接入",
+            "资料"
+          ],
+          "line_start": 12,
+          "line_end": 13
+        },
+        {
+          "id": "delivery-confirmation-current",
+          "topic": "delivery_confirmation",
+          "match_all": [
+            "交付",
+            "确认"
+          ],
+          "line_start": 16,
+          "line_end": 17
+        }
+      ]
+    },
+    {
+      "id": "conflicting-guide",
+      "title": "云杉示例团队｜交付确认补充指引",
+      "version": "1.0",
+      "path": "conflicting-guide.md",
+      "sha256": "bde589cb8e63053533dde8af24f1f5b123f38443683b5eaf0df061bc86b0ed73",
+      "effective_from": "2026-12-01",
+      "valid_until": "2027-12-31",
+      "status": "approved",
+      "claims": [
+        {
+          "id": "delivery-confirmation-conflict",
+          "topic": "delivery_confirmation",
+          "match_all": [
+            "交付",
+            "确认"
+          ],
+          "line_start": 12,
+          "line_end": 13
+        }
+      ]
+    },
+    {
+      "id": "expired-guide",
+      "title": "云杉示例团队｜旧版演示预约指引",
+      "version": "0.9",
+      "path": "expired-guide.md",
+      "sha256": "4b16bb822241c2a7bf56c92e9a4fcb12c6a86940e43583127b126b7f441ce8a4",
+      "effective_from": "2026-01-01",
+      "valid_until": "2026-11-30",
+      "status": "approved",
+      "claims": [
+        {
+          "id": "demo-booking-expired",
+          "topic": "demo_booking",
+          "match_all": [
+            "演示",
+            "预约"
+          ],
+          "line_start": 12,
+          "line_end": 13
+        }
+      ]
+    },
+    {
+      "id": "draft-guide",
+      "title": "云杉示例团队｜价格估算草案",
+      "version": "0.1-draft",
+      "path": "draft-guide.md",
+      "sha256": "be1444d1131bf2f5888efb7ed400fea055c8940af0554d9829073295db465c55",
+      "effective_from": "2026-12-01",
+      "valid_until": "2027-12-31",
+      "status": "draft",
+      "claims": [
+        {
+          "id": "price-estimate-draft",
+          "topic": "price_estimate",
+          "match_all": [
+            "价格",
+            "估算"
+          ],
+          "line_start": 12,
+          "line_end": 13
+        }
+      ]
+    }
+  ]
+}
