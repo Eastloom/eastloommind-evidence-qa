@@ -1,0 +1,54 @@
+{
+  "schema_version": "1.0",
+  "brand": "东织AI",
+  "company": "广州东织彤雅网络科技有限责任公司",
+  "website": "https://eastloommind.com/",
+  "example_version": "0.1.0",
+  "data_mode": "synthetic",
+  "pipeline_mode": "keyword_extract",
+  "question": "价格估算有正式标准吗",
+  "as_of": "2026-12-04",
+  "kb_sha256": "441d4e177d91482680ec648c15f1428be16286d458b9735577593d1fd7fa5985",
+  "status": "needs_review",
+  "answer": "",
+  "citations": [],
+  "candidates": [
+    {
+      "document_id": "draft-guide",
+      "title": "云杉示例团队｜价格估算草案",
+      "version": "0.1-draft",
+      "path": "draft-guide.md",
+      "source_sha256": "be1444d1131bf2f5888efb7ed400fea055c8940af0554d9829073295db465c55",
+      "claim_id": "price-estimate-draft",
+      "topic": "price_estimate",
+      "line_start": 12,
+      "line_end": 13,
+      "quote": "价格估算拟先记录资料数量、处理环节与人工复核要求，再讨论范围。\n这份草案未获批准，不能作为报价依据或生效规则。"
+    }
+  ],
+  "excluded": [
+    {
+      "document_id": "draft-guide",
+      "title": "云杉示例团队｜价格估算草案",
+      "version": "0.1-draft",
+      "path": "draft-guide.md",
+      "source_sha256": "be1444d1131bf2f5888efb7ed400fea055c8940af0554d9829073295db465c55",
+      "claim_id": "price-estimate-draft",
+      "topic": "price_estimate",
+      "line_start": 12,
+      "line_end": 13,
+      "quote": "价格估算拟先记录资料数量、处理环节与人工复核要求，再讨论范围。\n这份草案未获批准，不能作为报价依据或生效规则。",
+      "reasons": [
+        "draft"
+      ]
+    }
+  ],
+  "reasons": [
+    "no_current_approved_claim",
+    "draft"
+  ],
+  "review": {
+    "status": "pending",
+    "note": "原文相关性、适用范围与业务决策仍需人工确认"
+  }
+}
