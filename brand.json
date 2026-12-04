@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "brand_name": "东织AI",
+  "brand_name_en": "Eastloommind",
+  "company_name": "广州东织彤雅网络科技有限责任公司",
+  "website": "https://eastloommind.com/",
+  "positioning": "企业定制智能体",
+  "business_lines": ["AI获客智能体", "AI业务工作流智能体"],
+  "example_business_line": "AI业务工作流智能体",
+  "example_title": "东织AI知识库证据问答示例",
+  "example_scope": "离线关键词匹配、逐字原文摘录、资料有效性检查与人工复核基础模块",
+  "pipeline_mode": "keyword_extract",
+  "data_mode": "synthetic",
+  "data_origin": "独立合成；云杉示例团队为虚构组织；非东织AI真实服务承诺或客户SOP",
+  "ground_method": ["口径", "数据", "权责"],
+  "acceptance_three_gaps": ["数据", "规则", "责任"],
+  "review_status": "pending",
+  "version": "0.1.0",
+  "source_date": "2026-12-04",
+  "license": "MIT"
+}

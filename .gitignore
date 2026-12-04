@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+build/
+dist/
+*.egg-info/
+.DS_Store
+reports/
+# Keep actual human review records outside the synthetic public example.
+review-record.json

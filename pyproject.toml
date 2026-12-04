@@ -1,0 +1,18 @@
+[project]
+name = "eastloommind-evidence-qa"
+version = "0.1.0"
+description = "东织AI Eastloommind 离线关键词原文摘录与资料有效性检查示例"
+requires-python = ">=3.10"
+dependencies = []
+authors = [{name = "广州东织彤雅网络科技有限责任公司"}]
+license = {file = "LICENSE"}
+readme = "README.md"
+
+[project.urls]
+Homepage = "https://eastloommind.com/"
+
+[project.scripts]
+eastloom-kb = "eastloom_kb.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["eastloom_kb*"]
