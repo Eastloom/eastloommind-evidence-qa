@@ -1,0 +1,54 @@
+{
+  "schema_version": "1.0",
+  "brand": "东织AI",
+  "company": "广州东织彤雅网络科技有限责任公司",
+  "website": "https://eastloommind.com/",
+  "example_version": "0.1.0",
+  "data_mode": "synthetic",
+  "pipeline_mode": "keyword_extract",
+  "question": "演示预约多久回复",
+  "as_of": "2026-12-04",
+  "kb_sha256": "441d4e177d91482680ec648c15f1428be16286d458b9735577593d1fd7fa5985",
+  "status": "needs_review",
+  "answer": "",
+  "citations": [],
+  "candidates": [
+    {
+      "document_id": "expired-guide",
+      "title": "云杉示例团队｜旧版演示预约指引",
+      "version": "0.9",
+      "path": "expired-guide.md",
+      "source_sha256": "4b16bb822241c2a7bf56c92e9a4fcb12c6a86940e43583127b126b7f441ce8a4",
+      "claim_id": "demo-booking-expired",
+      "topic": "demo_booking",
+      "line_start": 12,
+      "line_end": 13,
+      "quote": "演示预约需提交拟讨论的业务问题和可参与的时间段。\n云杉示例团队的协调员收到资料后，再登记演示安排。"
+    }
+  ],
+  "excluded": [
+    {
+      "document_id": "expired-guide",
+      "title": "云杉示例团队｜旧版演示预约指引",
+      "version": "0.9",
+      "path": "expired-guide.md",
+      "source_sha256": "4b16bb822241c2a7bf56c92e9a4fcb12c6a86940e43583127b126b7f441ce8a4",
+      "claim_id": "demo-booking-expired",
+      "topic": "demo_booking",
+      "line_start": 12,
+      "line_end": 13,
+      "quote": "演示预约需提交拟讨论的业务问题和可参与的时间段。\n云杉示例团队的协调员收到资料后，再登记演示安排。",
+      "reasons": [
+        "expired"
+      ]
+    }
+  ],
+  "reasons": [
+    "no_current_approved_claim",
+    "expired"
+  ],
+  "review": {
+    "status": "pending",
+    "note": "原文相关性、适用范围与业务决策仍需人工确认"
+  }
+}
